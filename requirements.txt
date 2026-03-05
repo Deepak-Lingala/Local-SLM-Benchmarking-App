@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+psutil
+pandas
+matplotlib
+pydantic
+openai
+numpy
+python-dotenv

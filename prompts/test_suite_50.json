@@ -1,0 +1,252 @@
+[
+    {
+        "id": 1,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Apple reported record quarterly revenue of $124 billion, exceeding analyst expectations."
+    },
+    {
+        "id": 2,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Tesla shares dropped 15% after CEO Elon Musk announced controversial policy changes."
+    },
+    {
+        "id": 3,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Google DeepMind's new AI model AlphaFold 3 can predict molecular interactions with unprecedented accuracy."
+    },
+    {
+        "id": 4,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Amazon laid off 18,000 employees in its largest workforce reduction ever."
+    },
+    {
+        "id": 5,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Microsoft's Azure cloud platform grew 29% year-over-year, maintaining strong market position."
+    },
+    {
+        "id": 6,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Netflix added 13 million subscribers in Q4, reversing its earlier subscriber decline."
+    },
+    {
+        "id": 7,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Samsung's latest Galaxy phone faces overheating complaints from users worldwide."
+    },
+    {
+        "id": 8,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Nvidia stock soared 240% this year driven by AI chip demand."
+    },
+    {
+        "id": 9,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Meta's Threads app reached 100 million users in just five days after launch."
+    },
+    {
+        "id": 10,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Boeing faces another safety investigation after door panel blowout incident."
+    },
+    {
+        "id": 11,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Spotify announced it will increase subscription prices across all tiers."
+    },
+    {
+        "id": 12,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Intel's foundry business reported $7 billion in losses, casting doubt on turnaround plans."
+    },
+    {
+        "id": 13,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Uber achieved its first full-year profit since going public in 2019."
+    },
+    {
+        "id": 14,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': OpenAI's valuation reached $80 billion following its latest funding round."
+    },
+    {
+        "id": 15,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Twitter's advertising revenue fell 59% since Elon Musk's acquisition."
+    },
+    {
+        "id": 16,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Moderna's updated COVID vaccine shows 54% effectiveness against new variants."
+    },
+    {
+        "id": 17,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Toyota maintained its position as the world's best-selling automaker for the fourth consecutive year."
+    },
+    {
+        "id": 18,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Coinbase received SEC approval for Bitcoin ETF trading, boosting crypto market sentiment."
+    },
+    {
+        "id": 19,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Disney's streaming business finally turned profitable after years of heavy investment."
+    },
+    {
+        "id": 20,
+        "category": "json_extraction",
+        "prompt": "Extract the following information as JSON with keys 'entity', 'sentiment', 'confidence': Cybertruck deliveries fall short of targets as production quality issues persist."
+    },
+    {
+        "id": 21,
+        "category": "reasoning",
+        "prompt": "A farmer has 17 sheep. All but 9 die. How many sheep are left? Explain your reasoning step by step."
+    },
+    {
+        "id": 22,
+        "category": "reasoning",
+        "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets? Show your work."
+    },
+    {
+        "id": 23,
+        "category": "reasoning",
+        "prompt": "A bat and ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost? Explain carefully."
+    },
+    {
+        "id": 24,
+        "category": "reasoning",
+        "prompt": "Three friends split a hotel bill of $30, paying $10 each. The clerk realizes the bill should be $25 and gives $5 to the bellboy. The bellboy keeps $2 and returns $1 to each friend. Each friend paid $9, totaling $27, plus the bellboy's $2 is $29. Where is the missing dollar?"
+    },
+    {
+        "id": 25,
+        "category": "reasoning",
+        "prompt": "You have 8 balls, one of which is slightly heavier. Using a balance scale, what is the minimum number of weighings needed to find the heavier ball? Explain your strategy."
+    },
+    {
+        "id": 26,
+        "category": "reasoning",
+        "prompt": "A snail is at the bottom of a 30-foot well. Each day it climbs 3 feet and slides back 2 feet at night. How many days does it take to reach the top? Show your reasoning."
+    },
+    {
+        "id": 27,
+        "category": "reasoning",
+        "prompt": "If you have a 3-gallon jug and a 5-gallon jug, how can you measure exactly 4 gallons of water? Describe the steps."
+    },
+    {
+        "id": 28,
+        "category": "reasoning",
+        "prompt": "There are 100 people in a room. 99% are left-handed. How many left-handed people must leave so that 98% of the remaining people are left-handed?"
+    },
+    {
+        "id": 29,
+        "category": "reasoning",
+        "prompt": "A lily pad doubles in size each day. If it takes 48 days to cover the entire lake, on what day does it cover half the lake? Explain."
+    },
+    {
+        "id": 30,
+        "category": "reasoning",
+        "prompt": "You're in a room with 3 light switches, each controlling one of 3 bulbs in another room. You can only enter the other room once. How do you determine which switch controls which bulb?"
+    },
+    {
+        "id": 31,
+        "category": "reasoning",
+        "prompt": "A clock gains 5 minutes every hour. If it is set correctly at noon, what time will it show when the actual time is 6 PM?"
+    },
+    {
+        "id": 32,
+        "category": "reasoning",
+        "prompt": "If you rearrange the letters 'CIFAIPC' you get the name of a: (a) city (b) animal (c) ocean (d) river. What is the answer and why?"
+    },
+    {
+        "id": 33,
+        "category": "reasoning",
+        "prompt": "Two trains are 200 miles apart heading toward each other. Train A goes 60 mph and Train B goes 40 mph. A bird flies at 80 mph between them. How far does the bird fly before the trains meet?"
+    },
+    {
+        "id": 34,
+        "category": "reasoning",
+        "prompt": "A man says 'Brothers and sisters I have none, but this man's father is my father's son.' Who is he pointing at?"
+    },
+    {
+        "id": 35,
+        "category": "reasoning",
+        "prompt": "You have 12 coins, one is counterfeit (either heavier or lighter). Using a balance 3 times, how do you find the counterfeit coin? Outline your approach."
+    },
+    {
+        "id": 36,
+        "category": "reasoning",
+        "prompt": "In a race, you overtake the person in second place. What position are you now in? Explain."
+    },
+    {
+        "id": 37,
+        "category": "reasoning",
+        "prompt": "How many times do the hands of a clock overlap in a 12-hour period? Show your reasoning."
+    },
+    {
+        "id": 38,
+        "category": "reasoning",
+        "prompt": "If the day before yesterday was Thursday, what day will it be the day after tomorrow?"
+    },
+    {
+        "id": 39,
+        "category": "reasoning",
+        "prompt": "A box contains 3 red balls, 4 blue balls, and 5 green balls. What is the minimum number of balls you must draw (without looking) to guarantee you have at least 2 balls of the same color?"
+    },
+    {
+        "id": 40,
+        "category": "reasoning",
+        "prompt": "Why is a manhole cover round? Provide at least two engineering reasons."
+    },
+    {
+        "id": 41,
+        "category": "instruction_following",
+        "prompt": "List exactly 5 programming languages, one per line, numbered 1-5. Do not include any descriptions or additional text."
+    },
+    {
+        "id": 42,
+        "category": "instruction_following",
+        "prompt": "Write exactly three sentences about machine learning. Each sentence must start with a different letter of the alphabet."
+    },
+    {
+        "id": 43,
+        "category": "instruction_following",
+        "prompt": "Respond with only the word 'yes' or 'no': Is the Earth flat?"
+    },
+    {
+        "id": 44,
+        "category": "instruction_following",
+        "prompt": "Write a 4-line poem where each line has exactly 5 words."
+    },
+    {
+        "id": 45,
+        "category": "instruction_following",
+        "prompt": "Convert the following to a bullet point list with exactly 3 items: Python is great for data science, web development, and automation."
+    },
+    {
+        "id": 46,
+        "category": "instruction_following",
+        "prompt": "Respond in exactly 10 words: What is the purpose of version control?"
+    },
+    {
+        "id": 47,
+        "category": "instruction_following",
+        "prompt": "Write a function signature (not implementation) in Python for a function called 'calculate_bmi' that takes height_m and weight_kg as parameters and returns a float."
+    },
+    {
+        "id": 48,
+        "category": "instruction_following",
+        "prompt": "Replace every vowel in the word 'BENCHMARKING' with an asterisk (*) and output only the result."
+    },
+    {
+        "id": 49,
+        "category": "instruction_following",
+        "prompt": "List the months of the year that have exactly 30 days. Output only the month names separated by commas."
+    },
+    {
+        "id": 50,
+        "category": "instruction_following",
+        "prompt": "Write a JSON object with exactly 3 keys: 'name' (string), 'age' (number), 'active' (boolean). Use sample values."
+    }
+]

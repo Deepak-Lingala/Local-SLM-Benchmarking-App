@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "headline": "Apple Unveils Revolutionary M4 Chip with 40% Performance Boost"
+    },
+    {
+        "id": 2,
+        "headline": "Federal Reserve Holds Interest Rates Steady Amid Inflation Concerns"
+    },
+    {
+        "id": 3,
+        "headline": "Tesla Stock Plummets 12% After Disappointing Q3 Earnings Report"
+    },
+    {
+        "id": 4,
+        "headline": "Google DeepMind Achieves Breakthrough in Protein Folding Prediction"
+    },
+    {
+        "id": 5,
+        "headline": "Amazon Workers Strike at Major Distribution Centers Over Pay Dispute"
+    },
+    {
+        "id": 6,
+        "headline": "NASA Successfully Launches Artemis III Moon Mission"
+    },
+    {
+        "id": 7,
+        "headline": "Microsoft Acquires AI Startup for $2.1 Billion to Boost Cloud Services"
+    },
+    {
+        "id": 8,
+        "headline": "Global Chip Shortage Expected to Ease by Mid-2025 Says Industry Report"
+    },
+    {
+        "id": 9,
+        "headline": "SpaceX Starship Completes First Successful Orbital Flight"
+    },
+    {
+        "id": 10,
+        "headline": "Meta Faces Antitrust Lawsuit Over Instagram and WhatsApp Acquisitions"
+    },
+    {
+        "id": 11,
+        "headline": "Bitcoin Surges Past $100K Following Spot ETF Approval"
+    },
+    {
+        "id": 12,
+        "headline": "OpenAI Releases GPT-5 with Enhanced Reasoning Capabilities"
+    },
+    {
+        "id": 13,
+        "headline": "European Union Passes Comprehensive AI Regulation Act"
+    },
+    {
+        "id": 14,
+        "headline": "Uber Reports First Annual Profit Since Going Public"
+    },
+    {
+        "id": 15,
+        "headline": "Climate Scientists Warn Arctic Ice Could Disappear by 2040"
+    },
+    {
+        "id": 16,
+        "headline": "Samsung Galaxy S25 Sales Exceed Expectations in First Week"
+    },
+    {
+        "id": 17,
+        "headline": "Nvidia Becomes Most Valuable Company Surpassing Apple"
+    },
+    {
+        "id": 18,
+        "headline": "Twitter Revenue Drops 50% as Advertisers Continue Exodus"
+    },
+    {
+        "id": 19,
+        "headline": "New Study Links Excessive Screen Time to Sleep Disorders in Teens"
+    },
+    {
+        "id": 20,
+        "headline": "Toyota Announces $35 Billion Investment in Electric Vehicle Production"
+    },
+    {
+        "id": 21,
+        "headline": "Cybersecurity Breach Exposes Data of 50 Million Healthcare Patients"
+    },
+    {
+        "id": 22,
+        "headline": "Netflix Subscriber Growth Slows as Competition Intensifies"
+    },
+    {
+        "id": 23,
+        "headline": "Scientists Discover New Antibiotic That Kills Drug-Resistant Bacteria"
+    },
+    {
+        "id": 24,
+        "headline": "Boeing 737 MAX Returns to Service After Safety Review Completion"
+    },
+    {
+        "id": 25,
+        "headline": "India Launches Its First Crewed Space Mission Successfully"
+    },
+    {
+        "id": 26,
+        "headline": "Walmart Raises Minimum Wage to $17 Per Hour Nationwide"
+    },
+    {
+        "id": 27,
+        "headline": "Researchers Develop Solar Panel with Record 47% Efficiency"
+    },
+    {
+        "id": 28,
+        "headline": "Ford Recalls 500,000 Vehicles Over Potential Brake System Defect"
+    },
+    {
+        "id": 29,
+        "headline": "Goldman Sachs Predicts Recession Risk Has Dropped to 15%"
+    },
+    {
+        "id": 30,
+        "headline": "TikTok Ban Upheld by Supreme Court Citing National Security Concerns"
+    }
+]

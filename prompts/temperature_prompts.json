@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "category": "factual",
+        "prompt": "What is the capital of France?"
+    },
+    {
+        "id": 2,
+        "category": "factual",
+        "prompt": "How many planets are in our solar system?"
+    },
+    {
+        "id": 3,
+        "category": "factual",
+        "prompt": "What year did World War II end?"
+    },
+    {
+        "id": 4,
+        "category": "factual",
+        "prompt": "What is the chemical formula for water?"
+    },
+    {
+        "id": 5,
+        "category": "factual",
+        "prompt": "Who wrote the novel '1984'?"
+    },
+    {
+        "id": 6,
+        "category": "classification",
+        "prompt": "Classify this sentence as positive or negative: 'The product exceeded my expectations.'"
+    },
+    {
+        "id": 7,
+        "category": "classification",
+        "prompt": "Is this sentence a question or a statement: 'The weather looks nice today.'"
+    },
+    {
+        "id": 8,
+        "category": "classification",
+        "prompt": "Classify this text as formal or informal: 'Hey dude, wanna grab lunch?'"
+    },
+    {
+        "id": 9,
+        "category": "classification",
+        "prompt": "Is this a technical or non-technical text: 'The API returns a JSON response with status code 200.'"
+    },
+    {
+        "id": 10,
+        "category": "classification",
+        "prompt": "Classify the sentiment: 'I am extremely disappointed with the service.'"
+    },
+    {
+        "id": 11,
+        "category": "short_answer",
+        "prompt": "What data structure uses FIFO ordering?"
+    },
+    {
+        "id": 12,
+        "category": "short_answer",
+        "prompt": "What does HTTP stand for?"
+    },
+    {
+        "id": 13,
+        "category": "short_answer",
+        "prompt": "Name the programming paradigm that uses classes and objects."
+    },
+    {
+        "id": 14,
+        "category": "short_answer",
+        "prompt": "What sorting algorithm has O(n log n) average time complexity and is commonly used in practice?"
+    },
+    {
+        "id": 15,
+        "category": "short_answer",
+        "prompt": "What is the default port number for HTTPS?"
+    },
+    {
+        "id": 16,
+        "category": "extraction",
+        "prompt": "Extract the person's name from this text: 'Dr. Sarah Chen published her findings in Nature last week.'"
+    },
+    {
+        "id": 17,
+        "category": "extraction",
+        "prompt": "What is the price mentioned in this text: 'The new laptop costs $1,299 and ships in 5-7 business days.'"
+    },
+    {
+        "id": 18,
+        "category": "extraction",
+        "prompt": "Extract the date from this text: 'The conference is scheduled for March 15, 2025 in San Francisco.'"
+    },
+    {
+        "id": 19,
+        "category": "extraction",
+        "prompt": "What company is mentioned: 'Microsoft announced its quarterly earnings beat analyst expectations.'"
+    },
+    {
+        "id": 20,
+        "category": "extraction",
+        "prompt": "Extract the location: 'The earthquake with magnitude 6.2 struck near Tokyo, Japan at 3:45 AM local time.'"
+    }
+]

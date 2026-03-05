@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "category": "general_knowledge",
+    "prompt": "Explain the difference between TCP and UDP in 3-4 sentences."
+  },
+  {
+    "id": 2,
+    "category": "general_knowledge",
+    "prompt": "What causes ocean tides? Provide a brief scientific explanation."
+  },
+  {
+    "id": 3,
+    "category": "general_knowledge",
+    "prompt": "Explain how GPS satellites determine your location."
+  },
+  {
+    "id": 4,
+    "category": "general_knowledge",
+    "prompt": "What is the difference between RAM and ROM?"
+  },
+  {
+    "id": 5,
+    "category": "general_knowledge",
+    "prompt": "Explain how the internet routes data packets."
+  },
+  {
+    "id": 6,
+    "category": "general_knowledge",
+    "prompt": "What is photosynthesis and why is it important?"
+  },
+  {
+    "id": 7,
+    "category": "general_knowledge",
+    "prompt": "How does HTTPS encryption work in simple terms?"
+  },
+  {
+    "id": 8,
+    "category": "general_knowledge",
+    "prompt": "What is the difference between a compiler and an interpreter?"
+  },
+  {
+    "id": 9,
+    "category": "general_knowledge",
+    "prompt": "Explain the water cycle in 3-4 sentences."
+  },
+  {
+    "id": 10,
+    "category": "general_knowledge",
+    "prompt": "What is the difference between supervised and unsupervised learning?"
+  },
+  {
+    "id": 11,
+    "category": "reasoning",
+    "prompt": "A train travels 120km in 2 hours. If it speeds up by 20%, how long does the same journey take?"
+  },
+  {
+    "id": 12,
+    "category": "reasoning",
+    "prompt": "If all Bloops are Razzles and all Razzles are Lazzles, are all Bloops Lazzles? Explain."
+  },
+  {
+    "id": 13,
+    "category": "reasoning",
+    "prompt": "You have 12 balls, one is heavier. With a balance scale and 3 weighings, how do you find it?"
+  },
+  {
+    "id": 14,
+    "category": "reasoning",
+    "prompt": "A store reduces a $200 item by 20% then increases it by 20%. What is the final price?"
+  },
+  {
+    "id": 15,
+    "category": "reasoning",
+    "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how long for 100 machines to make 100 widgets?"
+  },
+  {
+    "id": 16,
+    "category": "reasoning",
+    "prompt": "What comes next in this sequence: 2, 6, 12, 20, 30, ___? Explain your reasoning."
+  },
+  {
+    "id": 17,
+    "category": "reasoning",
+    "prompt": "Three friends split a $30 bill. They each pay $10. The waiter returns $5 but keeps $2. Where did the missing $1 go?"
+  },
+  {
+    "id": 18,
+    "category": "reasoning",
+    "prompt": "A bat and ball cost $1.10 total. The bat costs $1 more than the ball. How much is the ball?"
+  },
+  {
+    "id": 19,
+    "category": "reasoning",
+    "prompt": "If you flip a fair coin 3 times, what is the probability of getting exactly 2 heads?"
+  },
+  {
+    "id": 20,
+    "category": "reasoning",
+    "prompt": "Rank these by speed: light, sound, commercial plane, cheetah. Justify your ranking."
+  },
+  {
+    "id": 21,
+    "category": "instruction_following",
+    "prompt": "List exactly 5 Python best practices. Number each one. Use one sentence per item."
+  },
+  {
+    "id": 22,
+    "category": "instruction_following",
+    "prompt": "Write a haiku about machine learning. Follow the 5-7-5 syllable structure strictly."
+  },
+  {
+    "id": 23,
+    "category": "instruction_following",
+    "prompt": "Summarize the French Revolution in exactly 3 bullet points. Each bullet must start with a year."
+  },
+  {
+    "id": 24,
+    "category": "instruction_following",
+    "prompt": "Give me 3 synonyms for 'happy'. Respond ONLY with the 3 words, comma-separated, nothing else."
+  },
+  {
+    "id": 25,
+    "category": "instruction_following",
+    "prompt": "Translate 'Good morning, how are you?' into Spanish, French, and German. Use this format: Language: Translation"
+  },
+  {
+    "id": 26,
+    "category": "instruction_following",
+    "prompt": "Write a function in Python that reverses a string. Include only the function, no explanation."
+  },
+  {
+    "id": 27,
+    "category": "instruction_following",
+    "prompt": "List the planets in our solar system in order from the sun. Number them 1-8."
+  },
+  {
+    "id": 28,
+    "category": "instruction_following",
+    "prompt": "Convert 100 Fahrenheit to Celsius. Show the formula and calculation. Give final answer in bold."
+  },
+  {
+    "id": 29,
+    "category": "instruction_following",
+    "prompt": "Give me a one-word answer: what is the capital of Japan?"
+  },
+  {
+    "id": 30,
+    "category": "instruction_following",
+    "prompt": "Write exactly 2 pros and 2 cons of remote work. Use a table format with columns: Type | Point"
+  }
+]
